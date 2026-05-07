@@ -20,7 +20,6 @@
       "default": "Premiere",
       "description": "Text for the tag that indicates the premiere of a season or a show. This should be as short as possible.",
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -28,7 +27,6 @@
       "default": "Finale",
       "description": "Text for the tag that indicates the finale of a season or a show. This should be as short as possible.",
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -38,8 +36,8 @@
       "exclude": []
     },
     "tag_text_remaining_episodes": {
-      "default": "{count} remaining",
-      "description": "Text for the tag that shows the number of remaining episodes in a show. This should be as short as possible.",
+      "default": "{count} left",
+      "description": "Text for the tag that shows the number of episodes left in a show. This should be as short as possible.",
       "variables": {
         "count": {
           "type": "number"
@@ -182,261 +180,187 @@
     "translated_value_genre_horror": {
       "default": "Horror",
       "description": "Text for the horror genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_comedy": {
       "default": "Comedy",
       "description": "Text for the comedy genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_action": {
       "default": "Action",
       "description": "Text for the action genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_adventure": {
       "default": "Adventure",
       "description": "Text for the adventure genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_animation": {
       "default": "Animation",
       "description": "Text for the animation genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_biography": {
       "default": "Biography",
       "description": "Text for the biography genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_children": {
       "default": "Children",
       "description": "Text for the children genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_crime": {
       "default": "Crime",
       "description": "Text for the crime genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_documentary": {
       "default": "Documentary",
       "description": "Text for the documentary genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_drama": {
       "default": "Drama",
       "description": "Text for the drama genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_family": {
       "default": "Family",
       "description": "Text for the family genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_fantasy": {
       "default": "Fantasy",
       "description": "Text for the fantasy genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_game_show": {
       "default": "Game Show",
       "description": "Text for the game show genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_history": {
       "default": "History",
       "description": "Text for the history genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_home_and_garden": {
       "default": "Home and Garden",
       "description": "Text for the home and garden genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_holiday": {
       "default": "Holiday",
       "description": "Text for the holiday genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_music": {
       "default": "Music",
       "description": "Text for the music genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_musical": {
       "default": "Musical",
       "description": "Text for the musical genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_mystery": {
       "default": "Mystery",
       "description": "Text for the mystery genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_news": {
       "default": "News",
       "description": "Text for the news genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_none": {
       "default": "None",
       "description": "Text for the none genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_reality": {
       "default": "Reality",
       "description": "Text for the reality genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_romance": {
       "default": "Romance",
       "description": "Text for the romance genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_short": {
       "default": "Short",
       "description": "Text for the short genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_soap": {
       "default": "Soap",
       "description": "Text for the soap genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_special_interest": {
       "default": "Special Interest",
       "description": "Text for the special interest genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_sporting_event": {
       "default": "Sporting Event",
       "description": "Text for the sporting event genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_suspense": {
       "default": "Suspense",
       "description": "Text for the suspense genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_talk_show": {
       "default": "Talk Show",
       "description": "Text for the talk show genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_thriller": {
       "default": "Thriller",
       "description": "Text for the thriller genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_war": {
       "default": "War",
       "description": "Text for the war genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_western": {
       "default": "Western",
       "description": "Text for the western genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_anime": {
       "default": "Anime",
       "description": "Text for the anime genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_superhero": {
       "default": "Superhero",
       "description": "Text for the superhero genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_donghua": {
       "default": "Donghua",
       "description": "Text for the donghua genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_mini_series": {
       "default": "Mini-Series",
       "description": "Text for the mini-series genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_genre_science_fiction": {
       "default": "Science Fiction",
       "description": "Text for the science fiction genre. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "button_label_remove_from_watchlist": {
       "default": "Remove \"{title}\" from your Watchlist",
@@ -717,14 +641,6 @@
         "ios"
       ]
     },
-    "list_title_coming_soon": {
-      "default": "Coming Soon",
-      "description": "Title for lists containing watchlisted movies that are coming soon. This title should be as short and concise as possible.",
-      "exclude": [
-        "web",
-        "ios"
-      ]
-    },
     "tag_text_tba": {
       "default": "TBA",
       "description": "Text for the tag that indicates that something has no release date yet. This should be as short as possible.",
@@ -882,8 +798,7 @@
       "default": "Shows",
       "description": "Title for lists containing shows related to a person's credits. This title should be as short and concise as possible.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "text_episodes_watched": {
@@ -902,8 +817,7 @@
       "default": "Movies",
       "description": "Title for lists containing movies related to a person's credits. This title should be as short and concise as possible.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "text_movies_watched": {
@@ -967,9 +881,7 @@
     "header_total_runtime": {
       "default": "Total Runtime",
       "description": "Header for the total runtime section. Shows the total time to watch all aired episodes of a show.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "header_country": {
       "default": "Country",
@@ -1036,16 +948,12 @@
     "header_director": {
       "default": "Director",
       "description": "Header for the director section.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "header_writer": {
       "default": "Writer",
       "description": "Header for the writer section.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "header_creator": {
       "default": "Creator",
@@ -1578,7 +1486,7 @@
       "exclude": []
     },
     "button_label_remove_from_watched": {
-      "default": "Remove \"{title}\" from your Watched list",
+      "default": "Remove \"{title}\" from your Watched history",
       "description": "Aria-label for the button that allows users to remove a movie, show, or episode from their watch history.",
       "variables": {
         "title": {
@@ -1591,7 +1499,7 @@
       ]
     },
     "warning_prompt_remove_from_watched": {
-      "default": "Are you sure you want to remove \"{title}\" from your Watched list? All plays will be removed.",
+      "default": "Are you sure you want to remove \"{title}\" from your Watched history? All plays will be removed.",
       "description": "Warning prompt shown when a user tries to remove a movie, show, or episode from their watch history.",
       "variables": {
         "title": {
@@ -1601,7 +1509,7 @@
       "exclude": []
     },
     "button_label_remove_from_history": {
-      "default": "Remove this play of \"{title}\" from your Watched list",
+      "default": "Remove this play of \"{title}\" from your Watched history",
       "description": "Aria-label for the button that allows users to remove a movie or episode from their watch history.",
       "variables": {
         "title": {
@@ -1614,7 +1522,7 @@
       ]
     },
     "warning_prompt_remove_single_watched": {
-      "default": "Are you sure you want to remove this play of \"{title}\" from your Watched list?",
+      "default": "Are you sure you want to remove this play of \"{title}\" from your Watched history?",
       "description": "Warning prompt shown when a user tries to remove a single play of a movie or episode from their watch history.",
       "variables": {
         "title": {
@@ -1710,89 +1618,62 @@
     "translated_value_status_released": {
       "default": "Released",
       "description": "Status value for released media items. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_planned": {
       "default": "Planned",
       "description": "Status value for planned media items. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_post_production": {
       "default": "Post-Production",
       "description": "Status value for media items that are in post-production. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_canceled": {
       "default": "Canceled",
       "description": "Status value for canceled media items. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_in_production": {
       "default": "In Production",
       "description": "Status value for media items that are currently in production. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_rumored": {
       "default": "Rumored",
       "description": "Status value for rumored media items. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_ended": {
       "default": "Ended",
       "description": "Status value for ended shows. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_returning_series": {
       "default": "Returning Series",
       "description": "Status value for returning shows. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_pilot": {
       "default": "Pilot",
       "description": "Status value for shows that are in the pilot stage. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "translated_value_status_continuing": {
       "default": "Continuing",
       "description": "Status value shows that are continuing. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "translated_value_status_upcoming": {
       "default": "Upcoming",
       "description": "Status value for upcoming media items. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "translated_value_status_unknown": {
       "default": "Unknown",
       "description": "Status value for media items with an unknown status. The value is sent back from the Trakt API.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "header_expected_premiere": {
       "default": "Expected Premiere",
@@ -2050,8 +1931,8 @@
         "android"
       ]
     },
-    "button_text_stream_on": {
-      "default": "Stream on",
+    "button_text_stream": {
+      "default": "Stream",
       "description": "Text for the button that allows users to stream a movie or show on an external service.",
       "exclude": [
         "ios",
@@ -2064,6 +1945,14 @@
       "exclude": [
         "android",
         "ios"
+      ]
+    },
+    "button_text_stream_on": {
+      "default": "Stream On",
+      "description": "Text for the button that allows users to stream a movie or show on an external service.",
+      "exclude": [
+        "android",
+        "web"
       ]
     },
     "header_streaming": {
@@ -2322,9 +2211,7 @@
     "list_title_collaborative_lists": {
       "default": "Collaborations",
       "description": "Title for lists containing collaborative lists the user is part of. This title should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "list_title_liked_lists": {
       "default": "Liked",
@@ -2413,13 +2300,6 @@
         "ios"
       ]
     },
-    "list_title_available_now": {
-      "default": "Available Now",
-      "description": "Title for lists containing watchlisted movies that are currently available to watch. This title should be as short and concise as possible.",
-      "exclude": [
-        "ios"
-      ]
-    },
     "tag_text_preview": {
       "default": "Preview",
       "description": "Text for the tag that indicates a preview feature. This should be as short as possible.",
@@ -2445,7 +2325,8 @@
       "default": "{day}s at {time}",
       "description": "Formatted text showing the recurring day and time a show airs.",
       "exclude": [
-        "android"
+        "android",
+        "ios"
       ],
       "variables": {
         "day": {
@@ -2464,7 +2345,7 @@
       ]
     },
     "warning_prompt_drop_show": {
-      "default": "Are you sure you want to drop \"{title}\" show? This will remove it from your Continue Watching list.",
+      "default": "Are you sure you want to drop \"{title}\"? This will remove it from your Continue Watching list.",
       "description": "Warning prompt shown when a user tries to drop a show.",
       "variables": {
         "title": {
@@ -2492,7 +2373,7 @@
       "exclude": []
     },
     "warning_prompt_drop_movie": {
-      "default": "Are you sure you want to drop \"{title}\"? This will remove it from your Continue Watching list.",
+      "default": "Are you sure you want to drop \"{title}\"? This will remove it from your \"Continue Watching\" list.",
       "description": "Warning prompt shown when a user tries to drop a movie.",
       "variables": {
         "title": {
@@ -2500,7 +2381,6 @@
         }
       },
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -2521,7 +2401,14 @@
       "default": "Drop movie",
       "description": "Text for the button that allows a user to drop a movie. Indicating that a user is no longer actively tracking this movie.",
       "exclude": [
-        "android",
+        "ios"
+      ]
+    },
+    "button_text_drop_episode": {
+      "default": "Drop episode",
+      "description": "Text for the button that allows a user to drop an episode watching. Indicating that a user is no longer actively watching this episode.",
+      "exclude": [
+        "web",
         "ios"
       ]
     },
@@ -2563,8 +2450,7 @@
       "default": "Hide recommendation",
       "description": "Text for the button that hides a recommended movie or show from the user's recommendations list.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "button_label_hide_recommendation": {
@@ -2598,7 +2484,9 @@
           "type": "string"
         }
       },
-      "exclude": []
+      "exclude": [
+        "android"
+      ]
     },
     "warning_prompt_mark_as_watched_show_until": {
       "default": "Are you sure you want to mark all unseen episodes of \"{title}\" as watched until episode {episode}? This will mark {count} episodes as watched.",
@@ -2642,7 +2530,6 @@
         }
       },
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -2662,7 +2549,6 @@
         }
       },
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -2730,6 +2616,14 @@
       "default": "Review",
       "description": "Title for the review dialog, which is used when a user is adding a new review.",
       "exclude": []
+    },
+    "list_title_replies": {
+      "default": "Replies",
+      "description": "Title for lists containing replies to a review. This title should be as short and concise as possible.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
     },
     "button_text_add_review": {
       "default": "Add Review",
@@ -2841,7 +2735,7 @@
       ]
     },
     "header_private_profile": {
-      "default": "This profile is private",
+      "default": "This profile is private.",
       "description": "Header for the section that indicates a user's profile is private.",
       "exclude": [
         "android",
@@ -2849,7 +2743,7 @@
       ]
     },
     "text_private_profile_description": {
-      "default": "As if there wasn't enough hidden already. {username}'s secrets remain their own.",
+      "default": "As if there wasn't enough hidden already, {username}'s secrets remain their own.",
       "description": "Description text for a private profile, a lighthearted fun message to indicate that it is a private profile.",
       "variables": {
         "username": {
@@ -2937,9 +2831,7 @@
     "button_text_manage_lists": {
       "default": "Manage lists",
       "description": "Text for the button that opens the lists drawer. This allows users to add or remove a movie or show from their lists.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "button_text_view_history": {
       "default": "View History",
@@ -3504,6 +3396,27 @@
         "ios"
       ]
     },
+    "button_text_cancel_follow_request": {
+      "default": "Cancel Request",
+      "description": "Text for the button that cancels a pending follow request sent to a private profile.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "button_label_cancel_follow_request": {
+      "default": "Cancel follow request to {username}",
+      "description": "Aria-label for the button that cancels a pending follow request sent to a private profile.",
+      "variables": {
+        "username": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
     "warning_prompt_unfollow_user": {
       "default": "Are you sure you want to unfollow {username}?",
       "description": "Warning prompt shown when a user tries to unfollow a profile.",
@@ -3620,6 +3533,13 @@
     "tag_text_blocked_user": {
       "default": "Blocked",
       "description": "Tag shown on another user's profile when the current user has blocked them.",
+      "exclude": [
+        "android"
+      ]
+    },
+    "tag_text_follow_request_pending": {
+      "default": "Pending",
+      "description": "Tag shown on another user's avatar when the current user's follow request is awaiting their approval.",
       "exclude": [
         "android",
         "ios"
@@ -4580,15 +4500,14 @@
     "link_text_feedback": {
       "default": "Feedback",
       "description": "Text for the link that takes users to the feedback page where they can make and vote on feature requests.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "link_text_terms_of_use": {
       "default": "Terms of Use",
       "description": "Text for the link that takes users to the terms of use page.",
       "exclude": [
-        "web"
+        "web",
+        "android"
       ]
     },
     "link_text_policy": {
@@ -4793,9 +4712,7 @@
     "text_cta_up_next_movies": {
       "default": "Your movies. Your pace. Jump back in exactly where you left off. What are you currently watching?",
       "description": "Call to action text shown in the Up Next list, encouraging users to add their favorite movies.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "text_cta_start_watching_media": {
       "default": "Your queue awaits. Add the shows and movies you're excited to start watching. What's next?",
@@ -4903,7 +4820,9 @@
     "text_cta_smart_lists": {
       "default": "Set the filters. Skip the curation. Your list builds and updates itself automatically.",
       "description": "Call to action text shown in the empty smart lists screen, encouraging users to create a smart list.",
-      "exclude": []
+      "exclude": [
+        "android"
+      ]
     },
     "text_cta_favorites": {
       "default": "Your faves. Your story. Spotlight the movies and shows that left a mark.",
@@ -5111,6 +5030,14 @@
         "ios"
       ]
     },
+    "error_text_unexpected_error_include_details": {
+      "default": "Please include these details when reporting the issue:",
+      "description": "Text shown on the unexpected error page, asking the user to include error details when reporting the issue.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
     "list_placeholder_no_filter_results": {
       "default": "Bummer, no hits. Your filter may have been a little too selective.",
       "description": "Placeholder text shown when there are no results for a filter.",
@@ -5271,7 +5198,6 @@
       "default": "Movie has been dropped.",
       "description": "Text shown when a user has dropped a movie (meaning he abandons watching it after few minutes).",
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -5302,14 +5228,6 @@
     "text_info_reply_deleted": {
       "default": "Reply has been deleted.",
       "description": "Text shown when a user has successfully deleted a reply",
-      "exclude": [
-        "ios",
-        "web"
-      ]
-    },
-    "button_text_long_press_for_more": {
-      "default": "Long press for more",
-      "description": "Text shown when a user can long press on a button to see more options.",
       "exclude": [
         "ios",
         "web"
@@ -5436,8 +5354,7 @@
       "default": "Data",
       "description": "Text for the link to the data settings page.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "link_text_advanced_settings": {
@@ -5734,7 +5651,6 @@
       "default": "Set as cover image",
       "description": "Text for the button that sets the background image of a movie, show, or episode as the users cover image. This must be as short as possible.",
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -5851,9 +5767,7 @@
     "header_appearance": {
       "default": "Appearance",
       "description": "Header for the section that allows users to change the appearance, i.e. color theme and language.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "description_appearance": {
       "default": "Change your theme and language settings.",
@@ -5873,9 +5787,7 @@
     "text_language": {
       "default": "Language",
       "description": "Text for the section that allows users to change the language.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "switch_label_toggle_halloween_filters": {
       "default": "Toggle halloween filters",
@@ -6056,30 +5968,24 @@
       "default": "Height",
       "description": "Header for the section that displays the person's height.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "header_birthday": {
       "default": "Birthday",
       "description": "Header for the section that displays the person's birthday.",
-      "exclude": [
-        "ios"
-      ]
+      "exclude": []
     },
     "header_age": {
       "default": "Age",
       "description": "Header for the section that displays the person's age.",
-      "exclude": [
-        "ios"
-      ]
+      "exclude": []
     },
     "header_date_of_death": {
       "default": "Date of death",
       "description": "Header for the section that displays the person's date of death.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "button_label_view_all_where_to_watch": {
@@ -6190,7 +6096,7 @@
       ]
     },
     "tag_text_remaining_duration": {
-      "default": "{duration} remaining",
+      "default": "{duration} left",
       "description": "Text for the tag that shows the remaining duration of an episode or movie. This should be as short as possible.",
       "variables": {
         "duration": {
@@ -6282,7 +6188,9 @@
     "button_text_sort_title": {
       "default": "Title",
       "description": "Text for the button that allows users to sort items alphabetically by title.",
-      "exclude": []
+      "exclude": [
+        "android"
+      ]
     },
     "button_label_sort_title": {
       "default": "Sort alphabetically",
@@ -6311,6 +6219,21 @@
     "button_label_sort_descending": {
       "default": "Sort descending",
       "description": "Aria-label for the button that allows users to sort items in descending order.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "button_text_sort_remaining": {
+      "default": "Remaining",
+      "description": "Text for the button that allows users to sort shows by the number of remaining episodes or movies to watch.",
+      "exclude": [
+        "android"
+      ]
+    },
+    "button_label_sort_remaining": {
+      "default": "Sort by remaining episodes or movies",
+      "description": "Aria-label for the button that allows users to sort shows by the number of remaining episodes or movies to watch.",
       "exclude": [
         "android",
         "ios"
@@ -6361,9 +6284,7 @@
     "list_title_from_my_history": {
       "default": "From My History",
       "description": "Title for lists containing movies or shows a user has seen a person in. This title should be as short and concise as possible.",
-      "exclude": [
-        "ios"
-      ]
+      "exclude": []
     },
     "list_placeholder_from_my_history": {
       "default": "You haven't seen {name} in anything yet.",
@@ -6484,9 +6405,7 @@
     "list_title_trivia": {
       "default": "Trivia",
       "description": "Title for lists containing trivia about a movie or show. This title should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "button_label_trivia_no_spoilers": {
       "default": "No spoilers",
@@ -6499,9 +6418,7 @@
     "button_text_trivia_no_spoilers": {
       "default": "No spoilers",
       "description": "Text for the button that allows users to only view spoiler free trivia. This title should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "button_label_trivia_spoilers": {
       "default": "Spoilers",
@@ -6514,24 +6431,20 @@
     "button_text_trivia_spoilers": {
       "default": "Spoilers",
       "description": "Text for the button that allows users to view trivia with spoilers. This title should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "button_text_stop_asking": {
       "default": "Stop asking",
       "description": "Text for the button that allows a user to stop prompted, for example being asked to rate what they recently saw.",
       "exclude": [
-        "ios",
-        "android"
+        "ios"
       ]
     },
     "warning_prompt_suppress_ratings_toast": {
       "default": "Do you want to stop being asked to rate what you recently watched?",
       "description": "Text for the warning prompt that appears to ask a user to stop being asked to rate what they recently watched.",
       "exclude": [
-        "ios",
-        "android"
+        "ios"
       ]
     },
     "button_text_restore_rating_prompts": {
@@ -6623,7 +6536,8 @@
       "default": "Year in Review & more.",
       "description": "Description used to promote a VIP package for the user.",
       "exclude": [
-        "web"
+        "web",
+        "android"
       ]
     },
     "button_label_like_list": {
@@ -6965,8 +6879,7 @@
       "default": "Clear watchlist",
       "description": "Label for the row in clear data settings that allows users to clear their entire watchlist.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "button_text_clear_watchlist": {
@@ -6989,16 +6902,14 @@
       "default": "Are you sure you want to clear your entire watchlist? This cannot be undone.",
       "description": "Warning prompt shown when a user tries to clear their entire watchlist.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "reset_status_cleared": {
       "default": "Watchlist cleared.",
       "description": "Status text shown when a watchlist clear has completed successfully.",
       "exclude": [
-        "android",
-        "ios"
+        "android"
       ]
     },
     "reset_status_clearing": {
@@ -7117,9 +7028,7 @@
     "text_vip_upsell_dive_deeper": {
       "default": "Dive deeper.",
       "description": "Text shown to encourage non-VIP users to subscribe to explore more detailed features and results.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "text_vip_upsell_sentiment": {
       "default": "Upgrade to VIP to unlock more insights.",
@@ -7193,7 +7102,6 @@
       "default": "No hype, just features.",
       "description": "Text used to promote the features of a VIP package for the user.",
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -7208,6 +7116,432 @@
       "default": "Lots of stats for every year you've been a member.",
       "description": "Description for the Year in Review VIP feature.",
       "exclude": [
+        "ios"
+      ]
+    },
+    "yir_title_year_to_date": {
+      "default": "Year to date",
+      "description": "Title shown for the current year's Year in Review.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_title_year_in_review": {
+      "default": "Year in Review",
+      "description": "Main title for the Year in Review page.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_totals": {
+      "default": "{year} Totals",
+      "description": "Section title for the yearly totals overview.",
+      "variables": {
+        "year": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_tv_shows": {
+      "default": "TV Shows",
+      "description": "Section title for TV shows statistics.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_movies": {
+      "default": "Movies",
+      "description": "Section title for movies statistics.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_highest_rated_shows": {
+      "default": "Highest Rated TV Shows",
+      "description": "Section title for highest rated TV shows.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_highest_rated_movies": {
+      "default": "Highest Rated Movies",
+      "description": "Section title for highest rated movies.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_show_genres": {
+      "default": "TV Show Genres",
+      "description": "Section title for TV show genres.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_movie_genres": {
+      "default": "Movie Genres",
+      "description": "Section title for movie genres.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_networks": {
+      "default": "TV Show Networks",
+      "description": "Section title for TV show networks.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_studios": {
+      "default": "Movie Studios",
+      "description": "Section title for movie studios.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_top_actors": {
+      "default": "Top Actors",
+      "description": "Section title for top actors.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_top_actresses": {
+      "default": "Top Actresses",
+      "description": "Section title for top actresses.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_top_directors": {
+      "default": "Top Directors",
+      "description": "Section title for top directors.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_section_title_top_writers": {
+      "default": "Top Writers",
+      "description": "Section title for top writers.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_calendar_first_play": {
+      "default": "first play of {year}",
+      "description": "Label for the first play of the year in the calendar section.",
+      "variables": {
+        "year": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_calendar_last_play": {
+      "default": "last play of {year}",
+      "description": "Label for the last play of the year in the calendar section.",
+      "variables": {
+        "year": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_most_watched": {
+      "default": "most watched {type}",
+      "description": "Label for most watched items.",
+      "variables": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_hours_watched": {
+      "default": "hours watched",
+      "description": "Label for hours watched statistic.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_per_month": {
+      "default": "per month",
+      "description": "Label for per month statistics.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_per_week": {
+      "default": "per week",
+      "description": "Label for per week statistics.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_per_day": {
+      "default": "per day",
+      "description": "Label for per day statistics.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_collected": {
+      "default": "collected",
+      "description": "Label for collected items statistic.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_plays_by_week": {
+      "default": "{type} plays by week",
+      "description": "Label for plays by week chart.",
+      "variables": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_plays_by_month": {
+      "default": "{type} plays by month",
+      "description": "Label for plays by month chart.",
+      "variables": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_plays_by_day": {
+      "default": "{type} plays by day of the week",
+      "description": "Label for plays by day of week chart.",
+      "variables": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_plays_by_hour": {
+      "default": "{type} plays by time of day",
+      "description": "Label for plays by time of day chart.",
+      "variables": {
+        "type": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_label_week_number": {
+      "default": "Week {weekNumber}",
+      "description": "Label for week number in charts.",
+      "variables": {
+        "weekNumber": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_play": {
+      "default": "{count, plural, one {play} other {plays}}",
+      "description": "Unit for plays (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_hour": {
+      "default": "{count, plural, one {hour} other {hours}}",
+      "description": "Unit for hours (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_rating": {
+      "default": "{count, plural, one {rating} other {ratings}}",
+      "description": "Unit for ratings (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_comment": {
+      "default": "{count, plural, one {comment} other {comments}}",
+      "description": "Unit for comments (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_list": {
+      "default": "{count, plural, one {list} other {lists}}",
+      "description": "Unit for lists (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_movie": {
+      "default": "{count, plural, one {movie} other {movies}}",
+      "description": "Unit for movies (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_show": {
+      "default": "{count, plural, one {show} other {shows}}",
+      "description": "Unit for shows (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_unit_episode": {
+      "default": "{count, plural, one {episode} other {episodes}}",
+      "description": "Unit for episodes (singular/plural).",
+      "variables": {
+        "count": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_button_previous": {
+      "default": "Previous",
+      "description": "Button text for previous page.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_button_next": {
+      "default": "Next",
+      "description": "Button text for next page.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_share_text": {
+      "default": "Check out my {year} Year in Review on Trakt",
+      "description": "Share text used when sharing a Year in Review page.",
+      "variables": {
+        "year": {
+          "type": "number"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_button_see_more": {
+      "default": "See More",
+      "description": "Button text for see more.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_state_loading": {
+      "default": "Loading...",
+      "description": "Loading state text.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "yir_upgrade_message": {
+      "default": "Upgrade to VIP and get your own all time and yearly Year in Review pages, plus a lot more great features!",
+      "description": "Message encouraging users to upgrade to VIP for Year in Review.",
+      "exclude": [
+        "android",
         "ios"
       ]
     },
@@ -7253,9 +7587,9 @@
         "ios"
       ]
     },
-    "vip_feature_title_increased_limits": {
-      "default": "Increased Limits",
-      "description": "Title for the Increased Limits VIP feature.",
+    "vip_text_vip_go_beyond_limits": {
+      "default": "Go beyond your limits",
+      "description": "Heading for the VIP section explaining what increased limits are offered.",
       "exclude": [
         "ios"
       ]
@@ -7295,7 +7629,6 @@
       "default": "Get more trivia and insights about the movies and shows you watch.",
       "description": "Description for the Trivia VIP feature.",
       "exclude": [
-        "android",
         "ios"
       ]
     },
@@ -7374,16 +7707,12 @@
     "vip_feature_title_profile_customisation": {
       "default": "More Customisation: Profile Header",
       "description": "Title for the VIP feature that allows profile header customisation.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "vip_feature_description_profile_customisation": {
       "default": "Personalize your profile with custom headers and make your Trakt presence uniquely yours.",
       "description": "Description for the VIP feature that allows profile header customisation.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "vip_feature_title_plex_sync": {
       "default": "Sync Plex more frequently",
@@ -7488,7 +7817,8 @@
       "default": "Built to last",
       "description": "Heading for the VIP costs section explaining what VIP supports.",
       "exclude": [
-        "ios"
+        "ios",
+        "android"
       ]
     },
     "text_vip_costs": {
@@ -7932,6 +8262,22 @@
     "text_info_liked_removed": {
       "default": "Removed from liked lists.",
       "description": "Text shown when a user has removed a list from their liked lists.",
+      "exclude": [
+        "ios",
+        "web"
+      ]
+    },
+    "text_info_cover_set": {
+      "default": "Cover image has been set.",
+      "description": "Text shown when a user has set a profile cover image.",
+      "exclude": [
+        "ios",
+        "web"
+      ]
+    },
+    "text_info_cover_removed": {
+      "default": "Cover image has been cleared.",
+      "description": "Text shown when a user has removed a profile cover image.",
       "exclude": [
         "ios",
         "web"
@@ -9004,9 +9350,7 @@
     "stat_text_plays": {
       "default": "Plays",
       "description": "Text for the plays stat, indicating the number of times a movie, show, or episode was watched. This should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "limit_title_watch_history": {
       "default": "Watch History",
@@ -9115,9 +9459,7 @@
     "stat_text_watchers": {
       "default": "Watchers",
       "description": "Text for the watchers stat, indicating the number of users who are watching a movie, show, or episode. This should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "limit_title_ratings": {
       "default": "Ratings",
@@ -9138,9 +9480,7 @@
     "stat_text_lists": {
       "default": "Lists",
       "description": "Text for the lists stat, indicating the number of lists that contain a movie, show, or episode. This should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "limit_title_offline_library": {
       "default": "Offline Library",
@@ -9161,9 +9501,7 @@
     "stat_text_favorited": {
       "default": "Favorites",
       "description": "Text for the favorites stat, indicating the number of times a movie, or show has been favorited. This should be as short and concise as possible.",
-      "exclude": [
-        "android"
-      ]
+      "exclude": []
     },
     "text_stats_day_count": {
       "default": "{count}-day",
@@ -10027,10 +10365,7 @@
     "list_title_progress": {
       "default": "Progress",
       "description": "Title for lists containing progress information for shows, e.g. in progress, completed, or dropped shows. This title should be as short and concise as possible.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "button_label_view_all_progress": {
       "default": "View all progress",
@@ -10048,6 +10383,22 @@
         "ios"
       ]
     },
+    "button_label_view_all_activity": {
+      "default": "View all activity",
+      "description": "Aria-label for the button that allows users to view all activity items.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "list_placeholder_reviews": {
+      "default": "You haven't written any reviews yet.",
+      "description": "Placeholder text shown when there are no reviews in the user's activity list.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
     "page_title_progress": {
       "default": "Progress",
       "description": "Title for the progress page.",
@@ -10059,26 +10410,17 @@
     "button_text_progress_in_progress": {
       "default": "In Progress",
       "description": "Text for the button that allows users to filter the list to only display shows that are in progress. This title should be as short and concise as possible.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "button_text_progress_completed": {
       "default": "Completed",
       "description": "Text for the button that allows users to filter the list to only display shows that are completed. This title should be as short and concise as possible.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "button_text_progress_dropped": {
       "default": "Dropped",
       "description": "Text for the button that allows users to filter the list to only display shows that are dropped. This title should be as short and concise as possible.",
-      "exclude": [
-        "android",
-        "ios"
-      ]
+      "exclude": []
     },
     "button_label_progress_in_progress": {
       "default": "View in progress shows",
@@ -10183,7 +10525,7 @@
     },
     "label_report_reason_language": {
       "default": "Wrong language",
-      "description": "Report reason: the content is in the wrong language, or \u2014 for reviews \u2014 not in English.",
+      "description": "Report reason: the content is in the wrong language, or — for reviews — not in English.",
       "exclude": [
         "android",
         "ios"
@@ -10328,6 +10670,315 @@
     "error_text_report_unknown": {
       "default": "Something went wrong while submitting this report. If this keeps happening, please <a>submit a new issue</a>.",
       "description": "Error shown in the report dialog when the report fails for an unexpected reason.",
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "text_rate_prompt_1": {
+      "default": "How did you like it?",
+      "description": "Prompt text shown when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rate_prompt_2": {
+      "default": "Your verdict?",
+      "description": "Prompt text shown when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rate_prompt_3": {
+      "default": "Worth the watch?",
+      "description": "Prompt text shown when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_cta_collab_lists": {
+      "default": "Lists you help curate. Work with others and track movies and shows together.",
+      "description": "Text for the call-to-action encouraging users to check out their collab lists. This should be a short sentence.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "warning_prompt_set_cover_image": {
+      "default": "Use \"{title}\" as your profile background image?",
+      "description": "Message shown to the user to confirm if they want to set a particular media image as their profile background image.",
+      "exclude": [
+        "web",
+        "ios"
+      ],
+      "variables": {
+        "title": {
+          "type": "string"
+        }
+      }
+    },
+    "text_no_rating": {
+      "default": "No rating",
+      "description": "Label for no/clear rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_1": {
+      "default": "Weak",
+      "description": "Label for 1 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_2": {
+      "default": "Terrible",
+      "description": "Label for 2 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_3": {
+      "default": "Bad",
+      "description": "Label for 3 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_4": {
+      "default": "Poor",
+      "description": "Label for 4 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_5": {
+      "default": "Meh",
+      "description": "Label for 5 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_6": {
+      "default": "Fair",
+      "description": "Label for 6 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_7": {
+      "default": "Good",
+      "description": "Label for 7 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_8": {
+      "default": "Great",
+      "description": "Label for 8 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_9": {
+      "default": "Superb",
+      "description": "Label for 9 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_rating_10": {
+      "default": "Absolute Cinema!",
+      "description": "Label for 10 star rating when asking users to rate a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "button_text_player_play_now": {
+      "default": "Play Now",
+      "description": "Text for the button that allows users to play a movie or show immediately.",
+      "exclude": [
+        "web"
+      ]
+    },
+    "button_text_player_resume": {
+      "default": "Resume",
+      "description": "Text for the button that allows users to resume watching a movie or show.",
+      "exclude": [
+        "web"
+      ]
+    },
+    "button_text_player_subtitles_off": {
+      "default": "Off",
+      "description": "Text for the button that allows users to turn subtitles off when watching a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "button_text_player_audio_default": {
+      "default": "Default",
+      "description": "Text for the button that allows users to select the default audio language when watching a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "header_player_subtitle": {
+      "default": "Subtitles",
+      "description": "Header for the section that allows users to select subtitle options for a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "header_player_subtitle_size": {
+      "default": "Size",
+      "description": "Header for the section that allows users to select subtitle options for a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "header_player_subtitle_language": {
+      "default": "Language",
+      "description": "Header for the section that allows users to select subtitle language for a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "header_player_audio": {
+      "default": "Audio",
+      "description": "Header for the section that allows users to select subtitle language for a movie or show.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_unavailable": {
+      "default": "Unavailable",
+      "description": "Label shown when an option or content is unavailable to display.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_plex_tv_library_description": {
+      "default": "Enable Trakt Plex Sync to access your Plex server media library.",
+      "description": "Description shown when a user has no Plex libraries connected. This should be a short sentence.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "header_settings_clear_cover": {
+      "default": "Clear Cover Image",
+      "description": "Header for the setting that allows users to clear their profile cover image.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "text_settings_clear_cover": {
+      "default": "Clear current cover image and return to the default.",
+      "description": "Description for the setting that allows users to clear their profile cover image.",
+      "exclude": [
+        "web",
+        "ios"
+      ]
+    },
+    "tab_text_more": {
+      "default": "More",
+      "description": "Text for the tab in the iPadOS and tvOS side bar that acts as a container for extra sections like Library and Watchlist. This should be kept as short as possible.",
+      "exclude": [
+        "android",
+        "web"
+      ]
+    },
+    "list_placeholder_library_plex_empty": {
+      "default": "You have no synced library items from Plex.",
+      "description": "Placeholder text shown in the library section on tvOS when there are no synced items from Plex. This should be a short and concise message.",
+      "exclude": [
+        "android",
+        "web"
+      ]
+    },
+    "button_text_open_in_service": {
+      "default": "Open in {service}",
+      "description": "Text for the button that allows users to open the current media in an external app. The variable {service} represents the name of the app (e.g., Infuse, Plex) where brand names may generally not translated.",
+      "variables": {
+        "service": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "web"
+      ]
+    },
+    "header_settings_translations": {
+      "default": "Translations",
+      "description": "Header for the section in settings that allows users to open CrowdIn translations project.",
+      "exclude": [
+        "ios",
+        "web"
+      ]
+    },
+    "text_settings_translations": {
+      "default": "Help translate the app and fix mistakes for your language.",
+      "description": "Description for the section in settings that allows users to open and join CrowdIn translations project. This should be a short and concise message.",
+      "exclude": [
+        "ios",
+        "web"
+      ]
+    },
+    "text_settings_play_subscriptions": {
+      "default": "Google Play Subscriptions",
+      "description": "Text for the section in settings that allows users to manage their Google Play subscription. This should be a short and concise message.",
+      "exclude": [
+        "ios",
+        "web"
+      ]
+    },
+    "button_label_history_slot": {
+      "default": "Watched between {startDate} and {endDate}",
+      "description": "Aria-label for the button that allows users to pick a date time range for when they watched a movie or episode.",
+      "variables": {
+        "startDate": {
+          "type": "string"
+        },
+        "endDate": {
+          "type": "string"
+        }
+      },
+      "exclude": [
+        "android",
+        "ios"
+      ]
+    },
+    "text_pick_history_slot": {
+      "default": "Pick where \"{title}\" fits into your watch history.",
+      "description": "Text shown when asking users to pick a date time range for when they watched a movie or episode. This should be a short and concise message.",
+      "variables": {
+        "title": {
+          "type": "string"
+        }
+      },
       "exclude": [
         "android",
         "ios"

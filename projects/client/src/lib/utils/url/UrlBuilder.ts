@@ -166,7 +166,8 @@ export const UrlBuilder = {
       return '/social/activity';
     },
   },
-  progress: (user: string) => `/users/${user}/progress`,
+  progress: (user: string, params: Record<string, string | number> = {}) =>
+    `/users/${user}/progress${buildParamString(sanitizeParams(params))}`,
   startWatching: (user: string, params: Record<string, string | number> = {}) =>
     `/users/${user}/start-watching${buildParamString(sanitizeParams(params))}`,
 
@@ -211,11 +212,12 @@ export const UrlBuilder = {
     history: (username: string) => `/profile/${username}/history`,
     social: (username: string) => `/profile/${username}/social`,
     progress: (username: string) => `/profile/${username}/progress`,
+    activity: (username: string) => `/profile/${username}/activity`,
   },
   users: (id: string) => ({
     lists: (slug: string, params: Record<string, string> = {}) =>
       `/users/${id}/lists/${slug}${
-        buildParamString({ ...sanitizeParams(params), type: params.type })
+        buildParamString({ ...sanitizeParams(params) })
       }`,
     yearToDate: (year: number) => `/users/${id}/year/${year}`,
     monthInReview: (year: number, month: number) =>
@@ -324,4 +326,10 @@ export const UrlBuilder = {
     wikipedia: (id: string) => `https://en.wikipedia.org/wiki/${id}`,
   },
   feedback: () => 'https://roadmap.trakt.tv',
+  api: {
+    shareableImage: {
+      openGraph: (type: 'movie' | 'show', slug: string) =>
+        `/api/shareable-image?type=${type}&slug=${slug}&variant=open-graph`,
+    },
+  },
 };

@@ -5,12 +5,12 @@
   import ErrorLockedAccountPage from "$lib/pages/errors/ErrorLockedAccountPage.svelte";
   import ErrorServicePage from "$lib/pages/errors/ErrorServicePage.svelte";
   import UnexpectedErrorPage from "$lib/pages/errors/UnexpectedErrorPage.svelte";
-  import { writable } from "$lib/utils/store/WritableSubject.ts";
   import * as Sentry from "@sentry/sveltekit";
   import { onMount } from "svelte";
   import { isErrorExempt } from "./_internal/errorExemptions.ts";
   import { mapToWellKnownError } from "./_internal/mapToWellKnownError";
   import { FETCH_ERROR_EVENT } from "./constants";
+  import { EXTENSION_PROTOCOLS } from "./constants/index.ts";
   import type { CustomFetchError } from "./models/CustomFetchError";
   import {
     WellKnownErrorType,
@@ -18,13 +18,15 @@
   } from "./models/WellKnownErrors";
 
   const { children }: ChildrenProps = $props();
-  const fetchError = writable<WellKnownError | undefined>(undefined);
-  const unexpectedError = writable<Error | undefined>(undefined);
+
+  let fetchError = $state<WellKnownError | undefined>(undefined);
+  let unexpectedError = $state<Error | undefined>(undefined);
+  let sessionId = $state<string | undefined>(undefined);
 
   onMount(() => {
     const handler = (event: Event) => {
       const errorEvent = event as CustomEvent<CustomFetchError>;
-      fetchError.set(mapToWellKnownError(errorEvent.detail));
+      fetchError = mapToWellKnownError(errorEvent.detail);
     };
 
     globalThis.window.addEventListener(FETCH_ERROR_EVENT, handler);
@@ -35,12 +37,13 @@
   });
 
   afterNavigate((_) => {
-    fetchError.set(undefined);
-    unexpectedError.set(undefined);
+    fetchError = undefined;
+    unexpectedError = undefined;
+    sessionId = undefined;
   });
 
-  const hasExemption = $derived(isErrorExempt($fetchError, page.route.id));
-  const hasError = $derived($fetchError || $unexpectedError);
+  const hasExemption = $derived(isErrorExempt(fetchError, page.route.id));
+  const hasError = $derived(fetchError || unexpectedError);
 </script>
 
 <svelte:window
@@ -50,38 +53,55 @@
       return;
     }
 
-    // Filter out errors from third-party scripts
-    if (!error.stack?.includes(window.location.hostname)) {
+    // Filter out extension noise and third-party scripts
+    const isExternalNoise =
+      !error.stack?.includes(window.location.hostname) ||
+      EXTENSION_PROTOCOLS.some((protocol) => error.stack?.includes(protocol));
+
+    if (isExternalNoise) return;
+
+    /*
+      Filter out errors caused by blocked frames e.g.,
+      due to popup blockers or browser privacy settings)
+    */
+    if (
+      error.name === "SecurityError" &&
+      error.message.toLowerCase().includes("blocked a frame")
+    ) {
       return;
     }
+
+    const id = crypto.randomUUID();
+    sessionId = id;
 
     Sentry.captureException(error, {
       tags: {
         type: "ErrorProvider",
+        sessionId: id,
       },
     });
-    unexpectedError.set(error);
+    unexpectedError = error;
   }}
 />
 
 {#if !hasExemption}
-  {#if $unexpectedError}
-    <UnexpectedErrorPage />
+  {#if unexpectedError}
+    <UnexpectedErrorPage error={unexpectedError} {sessionId} />
   {/if}
 
-  {#if $fetchError?.type === WellKnownErrorType.LockedAccountError}
+  {#if fetchError?.type === WellKnownErrorType.LockedAccountError}
     <ErrorLockedAccountPage />
   {/if}
 
-  {#if $fetchError?.type === WellKnownErrorType.RateLimitError}
-    <ErrorServicePage message={$fetchError.message} />
+  {#if fetchError?.type === WellKnownErrorType.RateLimitError}
+    <ErrorServicePage message={fetchError.message} />
   {/if}
 
-  {#if $fetchError?.type === WellKnownErrorType.ServerError}
-    <ErrorServicePage message={$fetchError.message} />
+  {#if fetchError?.type === WellKnownErrorType.ServerError}
+    <ErrorServicePage message={fetchError.message} />
   {/if}
 
-  {#if $fetchError?.type === WellKnownErrorType.NotFoundError}
+  {#if fetchError?.type === WellKnownErrorType.NotFoundError}
     <Error404Page />
   {/if}
 {/if}

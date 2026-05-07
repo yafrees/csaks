@@ -5,7 +5,7 @@
 </script>
 
 <div class="trakt-blocked-user-tag">
-  <TextTag>
+  <TextTag classList="blocked-user-tag">
     {#snippet icon()}
       <BlockIcon />
     {/snippet}
@@ -15,7 +15,7 @@
 
 <style lang="scss">
   .trakt-blocked-user-tag {
-    :global(.trakt-text-tag) {
+    :global(.blocked-user-tag) {
       background-color: var(--color-foreground-red);
       color: var(--color-background-red);
 
